@@ -23,6 +23,31 @@ disableKinds = ['taxonomy', 'term', 'rss', 'sitemap']
     "Every module is <strong>pure Go, <code>CGO_ENABLED=0</code></strong>, reuses standard XDG base-directory resolution instead of reinventing it, and cross-compiles to a static binary. Each spec is one small module, so a caller pulls in only what it needs. They are the desktop-integration layer beneath <a href=\"https://github.com/go-widgets\">go-widgets</a> launchers and shells."
   ]
 
+# The module list docscan and the hero strip read; the cards in
+# layouts/index.html carry the prose, this list carries the names.
+[[params.repos]]
+  name = "desktopentry"
+[[params.repos]]
+  name = "icontheme"
+[[params.repos]]
+  name = "mime"
+[[params.repos]]
+  name = "mimeapps"
+[[params.repos]]
+  name = "menu"
+[[params.repos]]
+  name = "notifications"
+[[params.repos]]
+  name = "x11"
+[[params.repos]]
+  name = "screencast"
+[[params.repos]]
+  name = "gvfs"
+[[params.repos]]
+  name = "logind"
+[[params.repos]]
+  name = "secretservice"
+
 [menu]
   [[menu.main]]
     identifier = "why"
